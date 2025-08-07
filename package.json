@@ -1,8 +1,11 @@
 {
-  "name": "node-direct",
+  "name": "node_project",
   "version": "1.0.0",
   "main": "app.js",
   "scripts": {
     "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
   }
 }

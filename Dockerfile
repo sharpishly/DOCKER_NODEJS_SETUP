@@ -1,11 +1,6 @@
-FROM node:20-slim
-
+FROM node:18
 WORKDIR /app
-
-COPY app.js package.json ./
-
+COPY package.json package-lock.json* ./
 RUN npm install
-
-EXPOSE 3000
-
-CMD ["npm", "start"]
+COPY . .
+CMD ["node", "app.js"]
