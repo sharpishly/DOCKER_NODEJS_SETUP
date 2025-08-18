@@ -41,6 +41,6 @@ jobs:
             docker-compose down
 
             # Start docker-compose
-            docker-compose up -d --build
+            docker-compose up
 
 
